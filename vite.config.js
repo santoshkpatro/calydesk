@@ -14,6 +14,9 @@ export default defineConfig({
   },
   build: {
     assetsDir: 'static/admin',
+    rollupOptions: {
+      input: 'admin.html',
+    },
   },
   server: {
     port: 5000,

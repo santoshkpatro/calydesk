@@ -11,6 +11,6 @@ api_router.register(r"auth", AuthViewSet, basename="auth")
 
 urlpatterns = [
     path("api/", include(api_router.urls)),
-    re_path(r"^admin/.*$", TemplateView.as_view(template_name="index.html")),
+    re_path(r"^admin/.*$", TemplateView.as_view(template_name="admin.html")),
     path("", IndexView.as_view(), name="index"),
 ]
